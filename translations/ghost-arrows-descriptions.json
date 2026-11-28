@@ -1,0 +1,219 @@
+{
+  "en-US": {
+    "name": "English (US)",
+    "languageLabel": "Language",
+    "aboutLabel": "About the game",
+    "short": "👻 Clear winding arrow puzzles where dashed ghosts slip through solid arrows.",
+    "full": "Some arrows can slip through each other. The trick is knowing which ones.\n\n➡️ How to play\nEvery board is a picture made of winding arrows. Tap one and the whole line slides in the direction it points. A blocked move costs one of your three lives. Clear every arrow to finish the level.\n\n👻 Ghost arrows\nFrom level 5, dashed ghost arrows and solid arrows can pass through each other. Two arrows of the same type still block each other, so look closely before you tap.\n\n🧩 Endless puzzles\nClear pictures shaped like foxes, rockets, castles, and more. Take on a bigger boss board every five levels.\n\n💡 Four boosters\n• Hint shows an arrow you can move.\n• Eraser removes an arrow you choose.\n• Paths shows which routes are clear.\n• Pass All lets your next arrow pass through any other arrow.\n\n🏆 Combos and daily quests\nChain quick moves for score combos and complete daily quests to earn rewards.\n\n🌙 Play at your own pace\nPlan your moves without a countdown, pinch to zoom on larger boards, and switch between light and dark themes."
+  },
+  "ru-RU": {
+    "name": "Русский",
+    "languageLabel": "Язык",
+    "aboutLabel": "Об игре",
+    "short": "👻 Убирайте стрелки с поля. Стрелки-призраки проходят сквозь обычные.",
+    "full": "Некоторые стрелки могут проходить друг сквозь друга. Главное — понять, какие.\n\n➡️ Как играть\nКаждое поле — это картинка из извилистых стрелок. Нажмите на стрелку, и вся линия поедет туда, куда указывает её наконечник. Если путь перекрыт, вы потеряете одну из трёх жизней. Уберите все стрелки, чтобы пройти уровень.\n\n👻 Стрелки-призраки\nС 5-го уровня на поле появляются пунктирные стрелки-призраки. Обычные и призрачные стрелки проходят друг сквозь друга, а стрелки одного типа перекрывают друг другу путь.\n\n🧩 Бесконечные головоломки\nОчищайте поля в форме лис, ракет, замков и других фигур. Каждый пятый уровень — босс с более крупным полем.\n\n💡 Четыре бустера\n• Подсказка покажет стрелку, которую можно убрать.\n• Ластик удалит выбранную стрелку.\n• Траектории покажут, какие пути свободны.\n• Сквозь всё позволит следующей стрелке пройти сквозь любые другие.\n\n🏆 Комбо и задания дня\nДелайте несколько быстрых ходов подряд, чтобы набрать больше очков. Выполняйте задания дня и получайте награды.\n\n🌙 Играйте в своём темпе\nПланируйте ходы без таймера, приближайте большие поля двумя пальцами и переключайтесь между светлой и тёмной темами."
+  },
+  "ar": {
+    "name": "العربية",
+    "languageLabel": "اللغة",
+    "aboutLabel": "نبذة عن اللعبة",
+    "short": "👻 أخلِ اللوحة. الأسهم الشبحية تعبر الأسهم العادية.",
+    "full": "بعض الأسهم تستطيع المرور عبر بعضها. السر هو معرفة أيّها.\n\n➡️ طريقة اللعب\nكل لوحة صورة مرسومة بأسهم متعرجة. اضغط على سهم لينزلق الخط كله في الاتجاه الذي يشير إليه. الحركة المحجوبة تكلّفك حياة من حيواتك الثلاث. أزل كل الأسهم لإنهاء المستوى.\n\n👻 الأسهم الشبحية\nابتداءً من المستوى 5، يمكن للأسهم الشبحية المتقطعة والأسهم العادية المرور عبر بعضها. لكن السهمين من النوع نفسه يعيق أحدهما الآخر، لذا دقّق قبل الضغط.\n\n🧩 ألغاز لا تنتهي\nأزل صورًا على شكل ثعالب وصواريخ وقلاع وغيرها. واجه لوحة زعيم أكبر كل خمسة مستويات.\n\n💡 أربع معززات\n• التلميح يعرض سهمًا يمكنك تحريكه.\n• الممحاة تزيل سهمًا تختاره.\n• المسارات تعرض الطرق المفتوحة.\n• تبديل الطور يتيح لسهمك التالي المرور عبر أي سهم آخر.\n\n🏆 التتابعات والمهام اليومية\nنفّذ حركات سريعة متتالية لتحصل على مجموعات نقاط، وأكمل المهام اليومية لكسب المكافآت.\n\n🌙 العب على راحتك\nخطّط لحركاتك بلا عدّ تنازلي، وكبّر اللوحات الكبيرة بإصبعيك، وبدّل بين المظهرين الفاتح والداكن."
+  },
+  "hu-HU": {
+    "name": "Magyar",
+    "languageLabel": "Nyelv",
+    "aboutLabel": "A játékról",
+    "short": "👻 Tisztítsd meg a táblát. A szellemnyilak átjutnak a sima nyilakon.",
+    "full": "Néhány nyíl át tud siklani egymáson. A trükk az, hogy tudd, melyikek.\n\n➡️ Hogyan játssz\nMinden tábla kanyargó nyilakból kirakott kép. Koppints egyre, és az egész vonal abba az irányba csúszik, amerre mutat. Ha egy lépés akadályba ütközik, elveszítesz egyet a három életedből. A pálya befejezéséhez ürítsd ki az összes nyilat.\n\n👻 Szellemnyilak\nAz 5. szinttől a szaggatott szellemnyilak és a sima nyilak át tudnak haladni egymáson. Az azonos típusú nyilak továbbra is akadályozzák egymást, ezért koppintás előtt nézd meg jól a táblát.\n\n🧩 Végtelen fejtörők\nTisztíts meg rókát, rakétát, várat és még sok mást formázó képeket. Minden ötödik szinten vállalj be egy nagyobb főellenség-táblát.\n\n💡 Négy erősítő\n• A Tipp megmutat egy mozdítható nyilat.\n• A Radír eltávolít egy általad választott nyilat.\n• A Pályák megmutatják, mely útvonalak szabadok.\n• A Fázisváltás lehetővé teszi, hogy a következő nyilad bármely másikon áthaladjon.\n\n🏆 Kombók és napi küldetések\nFűzd össze a gyors lépéseket pontszámkombókért, és teljesíts napi küldetéseket jutalmakért.\n\n🌙 Játssz a saját tempódban\nTervezd meg a lépéseidet visszaszámlálás nélkül, nagyobb táblákon csippentéssel nagyíts, és válts világos vagy sötét témára."
+  },
+  "vi": {
+    "name": "Tiếng Việt",
+    "languageLabel": "Ngôn ngữ",
+    "aboutLabel": "Giới thiệu trò chơi",
+    "short": "👻 Dọn sạch bàn chơi. Mũi tên ma xuyên qua mũi tên thường.",
+    "full": "Một số mũi tên có thể xuyên qua nhau. Mấu chốt là biết mũi nào.\n\n➡️ Cách chơi\nMỗi bàn là một bức hình được tạo từ những mũi tên uốn lượn. Chạm vào một mũi tên, cả đường sẽ trượt theo hướng nó chỉ. Nước đi bị chặn sẽ mất một trong ba mạng. Dọn sạch mọi mũi tên để hoàn thành màn.\n\n👻 Mũi tên ma\nTừ màn 5, mũi tên ma nét đứt và mũi tên thường có thể xuyên qua nhau. Hai mũi tên cùng loại vẫn chặn nhau, vì vậy hãy quan sát kỹ trước khi chạm.\n\n🧩 Câu đố bất tận\nDọn sạch các hình cáo, tên lửa, lâu đài và nhiều hình khác. Đối đầu với bàn trùm lớn hơn sau mỗi năm màn.\n\n💡 Bốn vật trợ giúp\n• Gợi ý cho biết một mũi tên bạn có thể di chuyển.\n• Cục tẩy xóa mũi tên bạn chọn.\n• Quỹ đạo cho biết đường đi nào đang thông thoáng.\n• Đổi pha cho phép mũi tên tiếp theo xuyên qua bất kỳ mũi tên nào khác.\n\n🏆 Chuỗi combo và nhiệm vụ hằng ngày\nThực hiện liên tiếp các nước đi nhanh để tạo combo điểm và hoàn thành nhiệm vụ hằng ngày để nhận thưởng.\n\n🌙 Chơi theo nhịp độ của bạn\nLên kế hoạch mà không bị đếm ngược, chụm để thu phóng bàn lớn và chuyển đổi giữa giao diện sáng và tối."
+  },
+  "el-GR": {
+    "name": "Ελληνικά",
+    "languageLabel": "Γλώσσα",
+    "aboutLabel": "Σχετικά με το παιχνίδι",
+    "short": "👻 Καθάρισε το ταμπλό. Τα βέλη-φαντάσματα περνούν από τα κανονικά βέλη.",
+    "full": "Μερικά βέλη μπορούν να περνούν το ένα μέσα από το άλλο. Το κόλπο είναι να ξέρεις ποια.\n\n➡️ Πώς παίζεται\nΚάθε ταμπλό είναι μια εικόνα φτιαγμένη από βέλη με στροφές. Πάτησε ένα και ολόκληρη η γραμμή γλιστρά προς την κατεύθυνση που δείχνει. Αν η κίνηση μπλοκαριστεί, χάνεις μία από τις τρεις ζωές σου. Αφαίρεσε όλα τα βέλη για να ολοκληρώσεις το επίπεδο.\n\n👻 Βέλη-φαντάσματα\nΑπό το επίπεδο 5, τα διακεκομμένα βέλη-φαντάσματα και τα κανονικά βέλη μπορούν να περνούν το ένα μέσα από το άλλο. Βέλη του ίδιου τύπου εξακολουθούν να μπλοκάρουν το ένα το άλλο, γι’ αυτό κοίτα προσεκτικά πριν πατήσεις.\n\n🧩 Ατελείωτοι γρίφοι\nΚαθάρισε εικόνες με σχήματα όπως αλεπούδες, πύραυλοι, κάστρα και πολλά άλλα. Αντιμετώπισε ένα μεγαλύτερο ταμπλό αρχηγού κάθε πέντε επίπεδα.\n\n💡 Τέσσερα ενισχυτικά\n• Η Υπόδειξη δείχνει ένα βέλος που μπορείς να κινήσεις.\n• Η Γόμα αφαιρεί ένα βέλος της επιλογής σου.\n• Οι Τροχιές δείχνουν ποιες διαδρομές είναι ελεύθερες.\n• Η Αλλαγή φάσης επιτρέπει στο επόμενο βέλος σου να περάσει μέσα από οποιοδήποτε άλλο.\n\n🏆 Συνδυασμοί και καθημερινές αποστολές\nΣύνδεσε γρήγορες κινήσεις για συνδυασμούς βαθμολογίας και ολοκλήρωσε καθημερινές αποστολές για να κερδίσεις ανταμοιβές.\n\n🌙 Παίξε με τον δικό σου ρυθμό\nΣχεδίασε τις κινήσεις σου χωρίς αντίστροφη μέτρηση, κάνε ζουμ με τσίμπημα σε μεγαλύτερα ταμπλό και εναλλάξου ανάμεσα σε ανοιχτό και σκούρο θέμα."
+  },
+  "da-DK": {
+    "name": "Dansk",
+    "languageLabel": "Sprog",
+    "aboutLabel": "Om spillet",
+    "short": "👻 Ryd brættet. Spøgelsespile passerer gennem almindelige pile.",
+    "full": "Nogle pile kan glide gennem hinanden. Tricket er at vide hvilke.\n\n➡️ Sådan spiller du\nHvert bræt er et billede lavet af snoede pile. Tryk på en pil, så glider hele linjen i den retning, spidsen peger. Et blokeret træk koster et af dine tre liv. Fjern alle pile for at gennemføre banen.\n\n👻 Spøgelsespile\nFra bane 5 kan stiplede spøgelsespile og almindelige pile glide gennem hinanden. Pile af samme type blokerer stadig hinanden, så kig godt efter, før du trykker.\n\n🧩 Uendelige gåder\nRyd billeder formet som ræve, raketter, slotte og meget mere. Udfordr et større bossbræt for hver femte bane.\n\n💡 Fire boostere\n• Tip viser en pil, du kan flytte.\n• Viskelæder fjerner en pil, du vælger.\n• Baner viser, hvilke ruter der er fri.\n• Faseskift lader din næste pil passere gennem alle andre pile.\n\n🏆 Kombinationsserier og daglige opgaver\nSæt hurtige træk sammen for pointkombinationer, og fuldfør daglige opgaver for at få belønninger.\n\n🌙 Spil i dit eget tempo\nPlanlæg dine træk uden nedtælling, zoom ind på større brætter med to fingre, og skift mellem lyst og mørkt tema."
+  },
+  "iw-IL": {
+    "name": "עברית",
+    "languageLabel": "שפה",
+    "aboutLabel": "על המשחק",
+    "short": "👻 פנו את הלוח. חצי רפאים עוברים דרך חצים רגילים.",
+    "full": "חלק מהחצים יכולים לעבור דרך אחרים. החוכמה היא לדעת אילו.\n\n➡️ איך משחקים\nכל לוח הוא תמונה שנוצרת מחצים מפותלים. הקישו על חץ, והקו כולו יחליק לכיוון שאליו הוא מצביע. מהלך חסום עולה באחד משלושת החיים שלכם. פנו את כל החצים כדי לסיים את השלב.\n\n👻 חצי רפאים\nמשלב 5, חצי רפאים מקווקווים וחצים רגילים יכולים לעבור זה דרך זה. שני חצים מאותו סוג עדיין חוסמים זה את זה, אז בדקו היטב לפני ההקשה.\n\n🧩 חידות בלי סוף\nפנו תמונות בצורת שועלים, רקטות, טירות ועוד. התמודדו עם לוח בוס גדול יותר כל חמישה שלבים.\n\n💡 ארבעה חיזוקים\n• רמז מציג חץ שאפשר להזיז.\n• מחק מסיר חץ שתבחרו.\n• מסלולים מציגים אילו נתיבים פנויים.\n• החלפת פאזה מאפשרת לחץ הבא שלכם לעבור דרך כל חץ אחר.\n\n🏆 רצפים ומשימות יומיות\nשרשרו מהלכים מהירים ליצירת שילובי ניקוד והשלימו משימות יומיות כדי לזכות בפרסים.\n\n🌙 שחקו בקצב שלכם\nתכננו מהלכים בלי ספירה לאחור, הגדילו לוחות גדולים בצביטה, ועברו בין ערכות נושא בהירות וכהות."
+  },
+  "id": {
+    "name": "Bahasa Indonesia",
+    "languageLabel": "Bahasa",
+    "aboutLabel": "Tentang gim",
+    "short": "👻 Kosongkan papan. Panah hantu menembus panah biasa.",
+    "full": "Beberapa panah bisa saling menembus. Kuncinya adalah mengetahui panah yang mana.\n\n➡️ Cara bermain\nSetiap papan adalah gambar yang tersusun dari panah berkelok. Ketuk satu panah dan seluruh garisnya akan bergeser ke arah yang ditunjuk. Gerakan yang terhalang mengurangi satu dari tiga nyawa Anda. Bersihkan semua panah untuk menyelesaikan level.\n\n👻 Panah hantu\nMulai level 5, panah hantu bergaris putus-putus dan panah biasa bisa saling menembus. Dua panah dengan jenis yang sama tetap saling menghalangi, jadi perhatikan baik-baik sebelum mengetuk.\n\n🧩 Teka-teki tanpa akhir\nBersihkan gambar berbentuk rubah, roket, kastel, dan lainnya. Hadapi papan bos yang lebih besar setiap lima level.\n\n💡 Empat booster\n• Petunjuk menunjukkan panah yang bisa Anda gerakkan.\n• Penghapus menghilangkan panah pilihan Anda.\n• Lintasan menunjukkan jalur mana yang terbuka.\n• Geser fase membuat panah berikutnya bisa menembus panah lain mana pun.\n\n🏆 Kombo dan misi harian\nRangkai gerakan cepat untuk mendapatkan kombo skor dan selesaikan misi harian untuk memperoleh hadiah.\n\n🌙 Main sesuai ritme Anda\nRencanakan gerakan tanpa hitung mundur, cubit untuk memperbesar papan yang lebih besar, dan beralih antara tema terang dan gelap."
+  },
+  "es-ES": {
+    "name": "Español (España)",
+    "languageLabel": "Idioma",
+    "aboutLabel": "Sobre el juego",
+    "short": "👻 Despeja el tablero. Las flechas fantasma atraviesan las normales.",
+    "full": "Algunas flechas pueden atravesarse entre sí. El truco está en saber cuáles.\n\n➡️ Cómo jugar\nCada tablero es un dibujo formado por flechas serpenteantes. Toca una y toda la línea se deslizará en la dirección de su punta. Si el camino está bloqueado, perderás una de tus tres vidas. Retira todas las flechas para completar el nivel.\n\n👻 Flechas fantasma\nA partir del nivel 5, las flechas fantasma, dibujadas con una línea discontinua, y las flechas normales pueden atravesarse entre sí. Dos flechas del mismo tipo se bloquean. Fíjate bien antes de tocar.\n\n🧩 Puzles sin fin\nDespeja tableros con forma de zorro, cohete, castillo y muchas figuras más. Cada cinco niveles te espera un tablero de jefe más grande.\n\n💡 Cuatro ayudas\n• Pista te indica qué flecha puedes mover.\n• Borrador elimina la flecha que elijas.\n• Trayectorias muestra qué caminos están despejados.\n• Cambio de fase permite que tu próxima flecha atraviese todas las demás.\n\n🏆 Combos y misiones diarias\nEncadena movimientos rápidos para conseguir combos de puntuación y completa misiones diarias para ganar recompensas.\n\n🌙 Juega a tu ritmo\nPlanea tus movimientos sin cuenta atrás, amplía los tableros grandes con dos dedos y alterna entre el tema claro y el oscuro."
+  },
+  "it-IT": {
+    "name": "Italiano",
+    "languageLabel": "Lingua",
+    "aboutLabel": "Informazioni sul gioco",
+    "short": "👻 Sgombra il tabellone. Le frecce fantasma attraversano quelle normali.",
+    "full": "Alcune frecce possono passare l’una attraverso l’altra. Il trucco è capire quali.\n\n➡️ Come si gioca\nOgni tabellone è un disegno composto da frecce sinuose. Tocca una freccia per far scorrere tutta la linea nella direzione della punta. Se la strada è bloccata, perdi una delle tue tre vite. Rimuovi tutte le frecce per completare il livello.\n\n👻 Frecce fantasma\nDal livello 5, le frecce fantasma tratteggiate e le frecce normali possono attraversarsi a vicenda. Due frecce dello stesso tipo si bloccano, quindi guarda bene prima di toccare.\n\n🧩 Rompicapi senza fine\nSgombra tabelloni a forma di volpe, razzo, castello e molto altro. Ogni cinque livelli ti aspetta un tabellone boss più grande.\n\n💡 Quattro potenziamenti\n• Suggerimento indica una freccia che puoi muovere.\n• Gomma elimina una freccia a tua scelta.\n• Traiettorie mostra quali percorsi sono liberi.\n• Cambio fase permette alla tua prossima freccia di attraversare tutte le altre.\n\n🏆 Combo e missioni giornaliere\nConcatena mosse rapide per ottenere combo e aumentare il punteggio. Completa le missioni giornaliere per ricevere ricompense.\n\n🌙 Gioca con calma\nPianifica le mosse senza conto alla rovescia, ingrandisci con due dita i tabelloni più grandi e passa dal tema chiaro a quello scuro."
+  },
+  "zh-TW": {
+    "name": "繁體中文",
+    "languageLabel": "語言",
+    "aboutLabel": "關於遊戲",
+    "short": "👻 清空棋盤上的箭頭。幽靈箭頭能穿過實線箭頭。",
+    "full": "有些箭頭可以互相穿過，關鍵在於找出哪些箭頭能通行。\n\n➡️ 遊玩方式\n每個棋盤都是由蜿蜒箭頭組成的圖案。點一下箭頭，整條線就會朝箭頭所指的方向滑出。若路徑受阻，就會失去一條命。清除所有箭頭即可完成關卡。\n\n👻 幽靈箭頭\n從第 5 關開始，虛線幽靈箭頭和實線箭頭可以互相穿過。同類型的箭頭仍會彼此阻擋，點擊前請仔細觀察。\n\n🧩 無盡謎題\n清除狐狸、火箭、城堡等各種造型的圖案。每五關還能挑戰更大的首領棋盤。\n\n💡 四種增益道具\n• 提示會指出一支可以移動的箭頭。\n• 橡皮擦會移除你選擇的箭頭。\n• 軌跡會顯示哪些路徑暢通。\n• 相位切換讓你的下一支箭頭穿過其他所有箭頭。\n\n🏆 連擊與每日任務\n快速連續移動來累積分數連擊，完成每日任務即可獲得獎勵。\n\n🌙 按自己的步調遊玩\n沒有倒數計時，可以慢慢規劃移動；大型棋盤可用雙指縮放，也能切換淺色與深色主題。"
+  },
+  "zh-CN": {
+    "name": "简体中文",
+    "languageLabel": "语言",
+    "aboutLabel": "关于游戏",
+    "short": "👻 清空棋盘上的箭头。幽灵箭头能穿过实线箭头。",
+    "full": "有些箭头可以互相穿过，关键在于找出哪些箭头能通行。\n\n➡️ 玩法介绍\n每个棋盘都是由蜿蜒箭头组成的图案。点击箭头，整条线就会朝箭头所指的方向滑出。若路径受阻，就会失去一条命。清除所有箭头即可完成关卡。\n\n👻 幽灵箭头\n从第 5 关开始，虚线幽灵箭头和实线箭头可以互相穿过。同类型的箭头仍会彼此阻挡，点击前请仔细观察。\n\n🧩 无尽谜题\n清除狐狸、火箭、城堡等各种造型的图案。每五关还可以挑战更大的首领棋盘。\n\n💡 四种助力道具\n• 提示会指出一支可以移动的箭头。\n• 橡皮擦会移除你选择的箭头。\n• 轨迹会显示哪些路线畅通。\n• 相位切换让你的下一支箭头穿过其他所有箭头。\n\n🏆 连击与每日任务\n快速连续移动来累积分数连击，完成每日任务即可获得奖励。\n\n🌙 按自己的节奏游玩\n没有倒计时，可以慢慢规划移动；大型棋盘可用双指缩放，也能切换浅色和深色主题。"
+  },
+  "ko-KR": {
+    "name": "한국어",
+    "languageLabel": "언어",
+    "aboutLabel": "게임 소개",
+    "short": "👻 보드를 비우세요. 고스트 화살은 실선 화살을 통과해요.",
+    "full": "화살끼리 서로 통과할 수 있습니다. 어떤 화살이 지나갈 수 있는지 알아내는 것이 핵심이에요.\n\n➡️ 플레이 방법\n각 보드는 구불구불한 화살로 만든 그림이에요. 화살을 탭하면 선 전체가 화살촉이 가리키는 방향으로 미끄러져 나갑니다. 길이 막혀 있으면 목숨 하나를 잃어요. 모든 화살을 없애면 레벨을 완료합니다.\n\n👻 고스트 화살\n레벨 5부터 점선 고스트 화살과 실선 화살은 서로 통과할 수 있어요. 같은 종류의 화살끼리는 서로 막으니 탭하기 전에 잘 살펴보세요.\n\n🧩 끝없는 퍼즐\n여우, 로켓, 성 등 다양한 모양의 그림을 완성하세요. 5레벨마다 더 큰 보스 보드에 도전할 수 있어요.\n\n💡 부스터 4종\n• 힌트는 움직일 수 있는 화살을 보여줘요.\n• 지우개는 원하는 화살을 지워요.\n• 경로는 통과할 수 있는 길을 보여줘요.\n• 페이즈 전환을 사용하면 다음 화살이 다른 모든 화살을 통과해요.\n\n🏆 콤보와 일일 퀘스트\n빠르게 연속으로 움직여 점수 콤보를 이어가고, 일일 퀘스트를 완료해 보상을 받으세요.\n\n🌙 원하는 속도로 플레이\n카운트다운 없이 수를 계획하고, 큰 보드는 두 손가락으로 확대하세요. 라이트 테마와 다크 테마도 전환할 수 있어요."
+  },
+  "ms": {
+    "name": "Bahasa Melayu",
+    "languageLabel": "Bahasa",
+    "aboutLabel": "Tentang permainan",
+    "short": "👻 Kosongkan papan. Anak panah hantu menembusi anak panah biasa.",
+    "full": "Sesetengah anak panah boleh menembusi satu sama lain. Helahnya ialah mengetahui yang mana.\n\n➡️ Cara bermain\nSetiap papan ialah gambar yang terbentuk daripada anak panah berliku. Ketik satu anak panah dan seluruh garis akan meluncur mengikut arah yang ditunjukkannya. Gerakan yang tersekat menggunakan satu daripada tiga nyawa anda. Kosongkan semua anak panah untuk menamatkan tahap.\n\n👻 Anak panah hantu\nMulai tahap 5, anak panah hantu bergaris putus-putus dan anak panah biasa boleh menembusi satu sama lain. Dua anak panah daripada jenis yang sama masih menghalang satu sama lain, jadi perhatikan betul-betul sebelum mengetik.\n\n🧩 Teka-teki tanpa henti\nKosongkan gambar berbentuk musang, roket, istana dan banyak lagi. Hadapi papan bos yang lebih besar setiap lima tahap.\n\n💡 Empat penggalak\n• Petunjuk menunjukkan anak panah yang boleh anda gerakkan.\n• Pemadam membuang anak panah pilihan anda.\n• Laluan menunjukkan laluan yang terbuka.\n• Anjak fasa membolehkan anak panah seterusnya menembusi mana-mana anak panah lain.\n\n🏆 Kombo dan misi harian\nRangkaikan gerakan pantas untuk kombo skor dan selesaikan misi harian untuk memperoleh ganjaran.\n\n🌙 Main mengikut rentak anda\nRancang gerakan tanpa kira detik, zum dengan cubitan pada papan yang lebih besar, dan tukar antara tema cerah dan gelap."
+  },
+  "de-DE": {
+    "name": "Deutsch",
+    "languageLabel": "Sprache",
+    "aboutLabel": "Über das Spiel",
+    "short": "👻 Räume das Feld. Geisterpfeile gleiten durch normale Pfeile.",
+    "full": "Manche Pfeile können durcheinander hindurchgleiten. Du musst nur herausfinden, welche.\n\n➡️ So spielst du\nJedes Spielfeld zeigt ein Bild aus gewundenen Pfeilen. Tippe auf einen Pfeil, damit die ganze Linie in Richtung seiner Spitze vom Feld gleitet. Ist der Weg versperrt, verlierst du eines deiner drei Leben. Entferne alle Pfeile, um das Level abzuschließen.\n\n👻 Geisterpfeile\nAb Level 5 können gestrichelte Geisterpfeile und normale Pfeile durcheinander hindurchgleiten. Pfeile desselben Typs blockieren sich weiterhin. Schau also genau hin, bevor du tippst.\n\n🧩 Endlose Rätsel\nRäume Spielfelder in Form von Füchsen, Raketen, Schlössern und mehr. Alle fünf Level erwartet dich ein größeres Boss-Spielfeld.\n\n💡 Vier Booster\n• Tipp zeigt dir einen Pfeil, den du bewegen kannst.\n• Radierer entfernt einen Pfeil deiner Wahl.\n• Bahnen zeigt, welche Wege frei sind.\n• Phasenwechsel lässt deinen nächsten Pfeil durch alle anderen Pfeile gleiten.\n\n🏆 Kombos und Tagesaufgaben\nMach mehrere Züge schnell hintereinander, um Kombos zu erzielen. Erledige Tagesaufgaben und sichere dir Belohnungen.\n\n🌙 Spiele in deinem Tempo\nPlane deine Züge ohne Zeitlimit, zoome auf großen Spielfeldern mit zwei Fingern und wechsle zwischen hellem und dunklem Design."
+  },
+  "nl-NL": {
+    "name": "Nederlands",
+    "languageLabel": "Taal",
+    "aboutLabel": "Over het spel",
+    "short": "👻 Maak het bord leeg. Spookpijlen gaan door gewone pijlen heen.",
+    "full": "Sommige pijlen kunnen door elkaar heen. De kunst is om te zien welke.\n\n➡️ Zo speel je\nElk bord is een afbeelding van kronkelende pijlen. Tik op een pijl en de hele lijn schuift in de richting van de punt. Een geblokkeerde zet kost je één van je drie levens. Haal alle pijlen weg om het level te voltooien.\n\n👻 Spookpijlen\nVanaf level 5 kunnen gestippelde spookpijlen en gewone pijlen door elkaar heen. Twee pijlen van hetzelfde type blokkeren elkaar wel. Kijk dus goed voordat je tikt.\n\n🧩 Eindeloos puzzelen\nMaak borden leeg in de vorm van vossen, raketten, kastelen en meer. Elke vijf levels wacht er een groter eindbaasbord op je.\n\n💡 Vier boosters\n• Hint wijst een pijl aan die je kunt verplaatsen.\n• Gum verwijdert een pijl naar keuze.\n• Banen laat zien welke routes vrij zijn.\n• Faseverschuiving laat je volgende pijl door alle andere pijlen heen gaan.\n\n🏆 Combo’s en dagelijkse opdrachten\nRijg snelle zetten aaneen voor scorecombo’s en voltooi dagelijkse opdrachten om beloningen te verdienen.\n\n🌙 Speel in je eigen tempo\nPlan je zetten zonder tijdslimiet, zoom met twee vingers in op grotere borden en wissel tussen het lichte en het donkere thema."
+  },
+  "no-NO": {
+    "name": "Norsk (bokmål)",
+    "languageLabel": "Språk",
+    "aboutLabel": "Om spillet",
+    "short": "👻 Tøm brettet. Spøkelsespiler går gjennom heltrukne piler.",
+    "full": "Noen piler kan gli gjennom hverandre. Trikset er å vite hvilke.\n\n➡️ Slik spiller du\nHvert brett er et bilde laget av slyngende piler. Trykk på en pil, så glir hele linjen i retningen spissen peker. Et blokkert trekk koster ett av de tre livene dine. Fjern alle pilene for å fullføre nivået.\n\n👻 Spøkelsespiler\nFra nivå 5 kan stiplede spøkelsespiler og heltrukne piler gli gjennom hverandre. Piler av samme type blokkerer fortsatt hverandre, så se nøye før du trykker.\n\n🧩 Endeløse puslespill\nFjern bilder formet som rever, raketter, slott og mer. Utfordre et større sjefbrett hvert femte nivå.\n\n💡 Fire boostere\n• Hint viser en pil du kan flytte.\n• Viskelær fjerner en pil du velger.\n• Baner viser hvilke ruter som er åpne.\n• Faseskifte lar den neste pilen din passere gjennom alle andre piler.\n\n🏆 Kombinasjoner og daglige oppdrag\nKjed raske trekk for poengkombinasjoner, og fullfør daglige oppdrag for å få belønninger.\n\n🌙 Spill i ditt eget tempo\nPlanlegg trekkene uten nedtelling, knip for å zoome på større brett, og bytt mellom lyst og mørkt tema."
+  },
+  "pl-PL": {
+    "name": "Polski",
+    "languageLabel": "Język",
+    "aboutLabel": "O grze",
+    "short": "👻 Oczyść planszę. Strzałki-duchy przenikają przez zwykłe strzałki.",
+    "full": "Niektóre strzałki mogą przez siebie przenikać. Sztuka polega na tym, by rozpoznać które.\n\n➡️ Jak grać\nKażda plansza to obrazek z krętych strzałek. Dotknij jednej z nich, a cała linia przesunie się w kierunku wskazywanym przez grot. Zablokowany ruch kosztuje jedno z trzech żyć. Usuń wszystkie strzałki, aby ukończyć poziom.\n\n👻 Strzałki-duchy\nOd 5. poziomu strzałki-duchy, oznaczone linią przerywaną, i zwykłe strzałki mogą przez siebie przenikać. Dwie strzałki tego samego typu nadal się blokują, więc dobrze się przyjrzyj, zanim dotkniesz planszy.\n\n🧩 Zagadki bez końca\nOczyszczaj plansze w kształcie lisów, rakiet, zamków i wielu innych figur. Co pięć poziomów czeka na ciebie większa plansza z bossem.\n\n💡 Cztery ułatwienia\n• Podpowiedź pokazuje strzałkę, którą można przesunąć.\n• Gumka usuwa wybraną strzałkę.\n• Trajektorie pokazują, które drogi są wolne.\n• Zmiana fazy pozwala następnej strzałce przeniknąć przez wszystkie pozostałe.\n\n🏆 Kombosy i zadania dnia\nWykonuj szybkie ruchy jeden po drugim, żeby łączyć je w kombosy i zdobywać więcej punktów. Wykonuj zadania dnia, by otrzymywać nagrody.\n\n🌙 Graj we własnym tempie\nPlanuj ruchy bez odliczania, przybliżaj większe plansze dwoma palcami i przełączaj się między jasnym a ciemnym motywem."
+  },
+  "pt-BR": {
+    "name": "Português (Brasil)",
+    "languageLabel": "Idioma",
+    "aboutLabel": "Sobre o jogo",
+    "short": "👻 Limpe o tabuleiro. Setas fantasmas atravessam as setas comuns.",
+    "full": "Algumas setas conseguem passar umas pelas outras. O segredo é descobrir quais.\n\n➡️ Como jogar\nCada tabuleiro é uma figura feita de setas sinuosas. Toque em uma seta e a linha inteira deslizará na direção da ponta. Se o caminho estiver bloqueado, você perde uma das suas três vidas. Remova todas as setas para concluir a fase.\n\n👻 Setas fantasmas\nA partir da fase 5, as setas fantasmas tracejadas e as setas comuns conseguem passar umas pelas outras. Duas setas do mesmo tipo ainda se bloqueiam, então observe bem antes de tocar.\n\n🧩 Quebra-cabeças sem fim\nLimpe tabuleiros em forma de raposa, foguete, castelo e muito mais. A cada cinco fases, encare um tabuleiro maior de chefe.\n\n💡 Quatro recursos\n• Dica mostra uma seta que você pode mover.\n• Borracha remove a seta que você escolher.\n• Trajetórias mostra quais caminhos estão livres.\n• Troca de fase permite que a próxima seta atravesse todas as outras.\n\n🏆 Combos e missões diárias\nFaça jogadas rápidas em sequência para criar combos e ganhar mais pontos. Complete missões diárias para receber recompensas.\n\n🌙 Jogue no seu ritmo\nPlaneje as jogadas sem contagem regressiva, use dois dedos para ampliar os tabuleiros maiores e alterne entre os temas claro e escuro."
+  },
+  "ro": {
+    "name": "Română",
+    "languageLabel": "Limbă",
+    "aboutLabel": "Despre joc",
+    "short": "👻 Eliberează tabla. Săgețile fantomă trec prin săgețile obișnuite.",
+    "full": "Unele săgeți pot trece prin altele. Trucul este să știi care dintre ele.\n\n➡️ Cum se joacă\nFiecare tablă este o imagine alcătuită din săgeți șerpuitoare. Atinge una, iar întreaga linie alunecă în direcția indicată. O mutare blocată te costă una dintre cele trei vieți. Elimină toate săgețile pentru a termina nivelul.\n\n👻 Săgeți fantomă\nÎncepând cu nivelul 5, săgețile fantomă punctate și cele obișnuite pot trece unele prin altele. Săgețile de același tip se blochează în continuare reciproc, așa că privește cu atenție înainte să atingi.\n\n🧩 Puzzle-uri fără sfârșit\nEliberează imagini în formă de vulpi, rachete, castele și multe altele. Înfruntă o tablă de boss mai mare la fiecare cinci niveluri.\n\n💡 Patru amplificatoare\n• Indiciul îți arată o săgeată pe care o poți muta.\n• Radiera elimină o săgeată aleasă de tine.\n• Traiectoriile arată care rute sunt libere.\n• Schimbarea de fază îi permite următoarei săgeți să treacă prin orice altă săgeată.\n\n🏆 Combinații și misiuni zilnice\nLeagă mutări rapide pentru combinații de puncte și completează misiuni zilnice ca să câștigi recompense.\n\n🌙 Joacă în ritmul tău\nPlanifică mutările fără cronometru, apropie degetele pentru a mări tablele mai mari și comută între temele luminoasă și întunecată."
+  },
+  "th": {
+    "name": "ไทย",
+    "languageLabel": "ภาษา",
+    "aboutLabel": "เกี่ยวกับเกม",
+    "short": "👻 เคลียร์กระดาน ลูกศรผีทะลุผ่านลูกศรปกติได้",
+    "full": "ลูกศรบางอันสามารถทะลุผ่านกันได้ เคล็ดลับคือการรู้ว่าลูกศรไหนทำได้\n\n➡️ วิธีเล่น\nกระดานแต่ละด่านเป็นภาพที่สร้างจากลูกศรคดเคี้ยว แตะลูกศรหนึ่งอัน แล้วเส้นทั้งหมดจะเลื่อนไปตามทิศที่ลูกศรชี้ การขยับที่ถูกขวางจะเสียหนึ่งชีวิตจากสามชีวิต เคลียร์ลูกศรทั้งหมดเพื่อผ่านด่าน\n\n👻 ลูกศรผี\nตั้งแต่ด่าน 5 เป็นต้นไป ลูกศรผีเส้นประและลูกศรปกติสามารถทะลุผ่านกันได้ แต่ลูกศรชนิดเดียวกันสองอันยังคงขวางกันอยู่ ดังนั้นดูก่อนแตะให้ดี\n\n🧩 ปริศนาไม่รู้จบ\nเคลียร์ภาพรูปสุนัขจิ้งจอก จรวด ปราสาท และอีกมากมาย ทุกห้าด่านจะได้เจอกระดานบอสที่ใหญ่ขึ้น\n\n💡 บูสเตอร์สี่ชนิด\n• คำใบ้แสดงลูกศรที่คุณขยับได้\n• ยางลบลบลูกศรที่คุณเลือก\n• เส้นทางแสดงว่าเส้นทางใดโล่ง\n• เลื่อนเฟสช่วยให้ลูกศรถัดไปทะลุผ่านลูกศรอื่นใดก็ได้\n\n🏆 คอมโบและภารกิจประจำวัน\nต่อท่าที่รวดเร็วเพื่อทำคอมโบคะแนน และทำภารกิจประจำวันให้สำเร็จเพื่อรับรางวัล\n\n🌙 เล่นตามจังหวะของคุณ\nวางแผนการเดินโดยไม่มีการนับถอยหลัง ใช้สองนิ้วซูมบนกระดานขนาดใหญ่ และสลับระหว่างธีมสว่างกับธีมมืด"
+  },
+  "tr-TR": {
+    "name": "Türkçe",
+    "languageLabel": "Dil",
+    "aboutLabel": "Oyun hakkında",
+    "short": "👻 Tahtayı temizle. Hayalet oklar normal okların içinden geçer.",
+    "full": "Bazı oklar birbirinin içinden geçebilir. İşin püf noktası hangilerinin geçebileceğini bilmektir.\n\n➡️ Nasıl oynanır\nHer tahta, kıvrımlı oklardan oluşan bir resimdir. Bir oka dokunduğunda çizginin tamamı gösterdiği yönde kayar. Hamlen engellenirse üç canından birini kaybedersin. Bölümü bitirmek için tüm okları temizle.\n\n👻 Hayalet oklar\n5. seviyeden itibaren kesik çizgili hayalet oklar ile normal oklar birbirlerinin içinden geçebilir. Aynı türdeki oklar yine birbirini engeller. Bu yüzden dokunmadan önce dikkatlice bak.\n\n🧩 Sonsuz bulmacalar\nTilki, roket, kale ve daha pek çok şeklin resmini temizle. Her beş seviyede bir daha büyük bir bölüm sonu canavarı tahtasına meydan oku.\n\n💡 Dört güçlendirici\n• İpucu, hareket ettirebileceğin bir oku gösterir.\n• Silgi, seçtiğin oku kaldırır.\n• Yörüngeler, hangi yolların açık olduğunu gösterir.\n• Faz kaydırma, sıradaki okun diğer tüm okların içinden geçmesini sağlar.\n\n🏆 Kombolar ve günlük görevler\nPuan komboları için hızlı hamleleri art arda yap ve ödül kazanmak için günlük görevleri tamamla.\n\n🌙 Kendi temponda oyna\nGeri sayım olmadan hamlelerini planla, büyük tahtaları iki parmağınla yakınlaştır ve açık ya da koyu tema arasında geçiş yap."
+  },
+  "uk": {
+    "name": "Українська",
+    "languageLabel": "Мова",
+    "aboutLabel": "Про гру",
+    "short": "👻 Прибирайте стрілки з поля. Стрілки-привиди проходять крізь звичайні.",
+    "full": "Деякі стрілки можуть проходити одна крізь одну. Головне — зрозуміти, які саме.\n\n➡️ Як грати\nКожне поле — це картинка зі звивистих стрілок. Торкніться стрілки, і вся лінія рушить у напрямку її вістря. Якщо шлях перекрито, ви втратите одне з трьох життів. Приберіть усі стрілки, щоб пройти рівень.\n\n👻 Стрілки-привиди\nЗ 5-го рівня на полі з’являються пунктирні стрілки-привиди. Вони та звичайні стрілки можуть проходити одна крізь одну. Стрілки одного типу перегороджують одна одній шлях, тож придивіться, перш ніж торкнутися екрана.\n\n🧩 Нескінченні головоломки\nОчищайте поля у формі лисиць, ракет, замків та інших фігур. На кожному п’ятому рівні на вас чекає більше поле з босом.\n\n💡 Чотири бустери\n• Підказка покаже стрілку, яку можна прибрати.\n• Гумка видалить вибрану стрілку.\n• Траєкторії покажуть, які шляхи вільні.\n• Зсув фази дасть наступній стрілці пройти крізь усі інші.\n\n🏆 Комбо й завдання дня\nРобіть кілька швидких ходів поспіль, щоб набрати більше очок. Виконуйте завдання дня й отримуйте нагороди.\n\n🌙 Грайте у своєму темпі\nПлануйте ходи без таймера, збільшуйте великі поля двома пальцями та перемикайтеся між світлою й темною темами."
+  },
+  "fil": {
+    "name": "Filipino",
+    "languageLabel": "Wika",
+    "aboutLabel": "Tungkol sa laro",
+    "short": "👻 Linisin ang board. Tumatagos ang palasong multo sa karaniwang palaso.",
+    "full": "May mga palasong kayang tumagos sa isa't isa. Ang sikreto ay malaman kung alin.\n\n➡️ Paano maglaro\nBawat board ay larawang binuo mula sa mga palasong paikot-ikot. I-tap ang isang palaso at uusog ang buong linya sa direksiyong itinuturo nito. Kapag naharang ang galaw, mababawasan ang isa sa tatlo mong buhay. Alisin ang lahat ng palaso para matapos ang level.\n\n👻 Mga palasong multo\nMula level 5, maaaring magdaan sa isa't isa ang mga putol-putol na palasong multo at mga karaniwang palaso. Nagbabara pa rin ang dalawang palasong magkapareho ang uri, kaya magmasid muna bago mag-tap.\n\n🧩 Walang katapusang palaisipan\nLinisin ang mga larawang hugis-soro, rocket, kastilyo, at marami pa. Harapin ang mas malaking board ng boss kada limang level.\n\n💡 Apat na booster\n• Ipinapakita ng Pahiwatig ang palasong maaari mong galawin.\n• Inaalis ng Pambura ang palasong pipiliin mo.\n• Ipinapakita ng Mga daan kung aling mga ruta ang maluwag.\n• Pinapadaan ng Lipat-phase ang susunod mong palaso sa alinmang ibang palaso.\n\n🏆 Mga combo at araw-araw na quest\nPagsunud-sunurin ang mabilis na galaw para makakuha ng score combo at tapusin ang araw-araw na quest para sa mga reward.\n\n🌙 Maglaro sa sarili mong bilis\nPlanuhin ang mga galaw nang walang countdown, kurutin para mag-zoom sa malalaking board, at magpalit sa pagitan ng light at dark na tema."
+  },
+  "fi-FI": {
+    "name": "Suomi",
+    "languageLabel": "Kieli",
+    "aboutLabel": "Tietoa pelistä",
+    "short": "👻 Tyhjennä pelilauta. Aavenuolet kulkevat yhtenäisten nuolten läpi.",
+    "full": "Jotkin nuolet voivat kulkea toistensa läpi. Tärkeintä on tietää, mitkä.\n\n➡️ Näin pelaat\nJokainen lauta on mutkittelevista nuolista muodostuva kuva. Napauta nuolta, niin koko viiva liukuu kärjen osoittamaan suuntaan. Estynyt siirto vie yhden kolmesta elämästäsi. Tyhjennä kaikki nuolet läpäistäksesi tason.\n\n👻 Aavenuolet\nTasosta 5 alkaen katkoviivaiset aavenuolet ja yhtenäiset nuolet voivat kulkea toistensa läpi. Samanlaiset nuolet estävät yhä toisiaan, joten katso tarkasti ennen napautusta.\n\n🧩 Loputtomasti pulmia\nTyhjennä kettuja, raketteja, linnoja ja muita muotoja esittävät kuviot. Haasta suurempi pomolauta joka viides taso.\n\n💡 Neljä tehostetta\n• Vihje näyttää nuolen, jota voit liikuttaa.\n• Pyyhekumi poistaa valitsemasi nuolen.\n• Reitit näyttää, mitkä kulkureitit ovat vapaita.\n• Vaihesiirto antaa seuraavan nuolesi kulkea kaikkien muiden nuolten läpi.\n\n🏆 Kombot ja päivittäiset tehtävät\nKetjuta nopeita siirtoja pistetyhdistelmiksi ja suorita päivittäisiä tehtäviä ansaitaksesi palkintoja.\n\n🌙 Pelaa omaan tahtiisi\nSuunnittele siirtoja ilman lähtölaskentaa, zoomaa suurempiin lautoihin nipistämällä ja vaihda vaalean ja tumman teeman välillä."
+  },
+  "fr-FR": {
+    "name": "Français (France)",
+    "languageLabel": "Langue",
+    "aboutLabel": "À propos du jeu",
+    "short": "👻 Videz le plateau. Les flèches fantômes traversent les flèches normales.",
+    "full": "Certaines flèches peuvent se traverser. À vous de repérer lesquelles.\n\n➡️ Comment jouer\nChaque plateau forme une image composée de flèches sinueuses. Touchez une flèche pour faire glisser toute la ligne dans la direction de sa pointe. Un passage bloqué vous coûte l’une de vos trois vies. Retirez toutes les flèches pour terminer le niveau.\n\n👻 Flèches fantômes\nÀ partir du niveau 5, les flèches fantômes en pointillés et les flèches normales peuvent se traverser. Deux flèches du même type se bloquent toujours. Observez bien le plateau avant de jouer.\n\n🧩 Des puzzles sans fin\nVidez des plateaux en forme de renard, de fusée, de château et bien d’autres encore. Tous les cinq niveaux, un plateau de boss plus grand vous attend.\n\n💡 Quatre bonus\n• Indice montre une flèche que vous pouvez déplacer.\n• Gomme retire la flèche de votre choix.\n• Trajectoires indique les passages libres.\n• Saut de phase permet à votre prochaine flèche de traverser toutes les autres.\n\n🏆 Combos et quêtes quotidiennes\nEnchaînez rapidement les coups pour réussir des combos et augmenter votre score. Terminez les quêtes quotidiennes pour obtenir des récompenses.\n\n🌙 Jouez à votre rythme\nPlanifiez vos coups sans compte à rebours, zoomez à deux doigts sur les grands plateaux et choisissez le thème clair ou sombre."
+  },
+  "hi-IN": {
+    "name": "हिन्दी",
+    "languageLabel": "भाषा",
+    "aboutLabel": "गेम के बारे में",
+    "short": "👻 बोर्ड साफ़ करें। भूतिया तीर सामान्य तीरों के आर-पार जाते हैं।",
+    "full": "कुछ तीर एक-दूसरे के आर-पार जा सकते हैं। तरकीब यह जानने में है कि कौन-से।\n\n➡️ कैसे खेलें\nहर बोर्ड घुमावदार तीरों से बनी एक तस्वीर है। किसी तीर पर टैप करें और पूरी रेखा उसकी दिशा में खिसक जाएगी। रुकी हुई चाल से आपकी तीन में से एक जान चली जाती है। स्तर पूरा करने के लिए सभी तीर हटाएँ।\n\n👻 भूतिया तीर\nस्तर 5 से, टूटी रेखाओं वाले भूतिया तीर और सामान्य तीर एक-दूसरे के आर-पार जा सकते हैं। एक ही प्रकार के दो तीर फिर भी एक-दूसरे को रोकते हैं, इसलिए टैप करने से पहले ध्यान से देखें।\n\n🧩 अंतहीन पहेलियाँ\nलोमड़ियों, रॉकेटों, किलों और कई अन्य आकृतियों वाली तस्वीरें साफ़ करें। हर पाँच स्तरों पर एक बड़े बॉस बोर्ड का सामना करें।\n\n💡 चार बूस्टर\n• संकेत ऐसा तीर दिखाता है जिसे आप चला सकते हैं।\n• रबर आपकी चुनी हुई तीर को हटाता है।\n• रास्ते दिखाते हैं कि कौन-से मार्ग खुले हैं।\n• फ़ेज़ बदलें आपके अगले तीर को किसी भी दूसरे तीर के आर-पार जाने देता है।\n\n🏆 कॉम्बो और दैनिक मिशन\nस्कोर कॉम्बो बनाने के लिए तेज़ चालें लगातार चलें और इनाम पाने के लिए दैनिक मिशन पूरे करें।\n\n🌙 अपनी गति से खेलें\nबिना उलटी गिनती के चालों की योजना बनाएँ, बड़े बोर्ड पर पिंच करके ज़ूम करें, और हल्की व गहरी थीम के बीच बदलें।"
+  },
+  "cs-CZ": {
+    "name": "Čeština",
+    "languageLabel": "Jazyk",
+    "aboutLabel": "O hře",
+    "short": "👻 Vyčisti hrací plochu. Šipky duchů projdou skrz běžné šipky.",
+    "full": "Některé šipky mohou procházet jedna druhou. Trik je vědět, které to jsou.\n\n➡️ Jak hrát\nKaždá plocha je obrázek složený z klikatých šipek. Klepni na jednu a celá čára sklouzne směrem, kterým ukazuje. Pokud se tah zablokuje, přijdeš o jeden ze tří životů. Dokonči úroveň odstraněním všech šipek.\n\n👻 Šipky duchů\nOd 5. úrovně mohou přerušované šipky duchů procházet skrz běžné šipky a naopak. Šipky stejného typu se ale dál blokují, proto si před klepnutím plochu dobře prohlédni.\n\n🧩 Nekonečné hádanky\nVyčisti obrázky ve tvaru lišek, raket, hradů a mnoha dalších věcí. Každých pět úrovní tě čeká větší plocha s bossem.\n\n💡 Čtyři posilovače\n• Nápověda ukáže šipku, se kterou můžeš pohnout.\n• Guma odstraní šipku, kterou si vybereš.\n• Trajektorie ukážou, které trasy jsou volné.\n• Posun fáze umožní tvé další šipce projít skrz kteroukoli jinou šipku.\n\n🏆 Kombinace a denní úkoly\nŘetěz rychlých tahů přináší bodové kombinace. Plň denní úkoly a získávej odměny.\n\n🌙 Hraj svým tempem\nPlánuj tahy bez odpočítávání, na větších plochách přibližuj dvěma prsty a přepínej mezi světlým a tmavým motivem."
+  },
+  "sv-SE": {
+    "name": "Svenska",
+    "languageLabel": "Språk",
+    "aboutLabel": "Om spelet",
+    "short": "👻 Rensa spelbrädet. Spökpilar går genom heldragna pilar.",
+    "full": "Vissa pilar kan passera genom varandra. Tricket är att veta vilka.\n\n➡️ Så spelar du\nVarje bräde är en bild av slingrande pilar. Tryck på en pil så glider hela linjen iväg i den riktning spetsen pekar. Ett blockerat drag kostar ett av dina tre liv. Rensa alla pilar för att klara nivån.\n\n👻 Spökpilar\nFrån nivå 5 kan streckade spökpilar och heldragna pilar passera genom varandra. Pilar av samma typ blockerar fortfarande varandra, så titta noga innan du trycker.\n\n🧩 Oändliga pussel\nRensa bilder formade som rävar, raketer, slott och mycket mer. Utmana en större bossbräda var femte nivå.\n\n💡 Fyra boosters\n• Ledtråd visar en pil som du kan flytta.\n• Suddgummi tar bort en pil som du väljer.\n• Banor visar vilka vägar som är fria.\n• Fasskifte låter din nästa pil passera genom alla andra pilar.\n\n🏆 Kombos och dagliga uppdrag\nKedja snabba drag för poängkombos och slutför dagliga uppdrag för att få belöningar.\n\n🌙 Spela i din egen takt\nPlanera dina drag utan nedräkning, nyp för att zooma på större bräden och växla mellan ljust och mörkt tema."
+  },
+  "ja-JP": {
+    "name": "日本語",
+    "languageLabel": "言語",
+    "aboutLabel": "ゲームについて",
+    "short": "👻 盤面の矢印を消そう。ゴースト矢印は実線の矢印をすり抜ける。",
+    "full": "矢印同士がすり抜けることがあります。どの矢印が通れるか見極めましょう。\n\n➡️ 遊び方\n盤面は、曲がりくねった矢印でできた絵です。矢印をタップすると、線全体が先端の向きにすべります。進路がふさがれているとライフを1つ失います。すべての矢印を消すとレベルクリアです。\n\n👻 ゴースト矢印\nレベル5から、点線のゴースト矢印と実線の矢印は互いにすり抜けられます。同じ種類の矢印同士はブロックし合うので、タップする前によく見ましょう。\n\n🧩 エンドレスパズル\nキツネ、ロケット、お城などの形をした絵をクリアしましょう。5レベルごとに、さらに大きなボス盤面に挑戦できます。\n\n💡 4つのブースター\n• ヒントは動かせる矢印を教えてくれます。\n• 消しゴムは選んだ矢印を消します。\n• 軌道は通れる進路を表示します。\n• フェーズシフトを使うと、次の矢印がほかのどの矢印もすり抜けます。\n\n🏆 コンボとデイリークエスト\n素早く連続で動かしてスコアコンボをつなげ、デイリークエストを達成して報酬を獲得しましょう。\n\n🌙 自分のペースでプレイ\nカウントダウンなしで手を考え、大きな盤面はピンチ操作で拡大。ライトテーマとダークテーマも切り替えられます。"
+  }
+}
