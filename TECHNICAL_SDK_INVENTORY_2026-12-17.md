@@ -31,6 +31,10 @@ Other Android dependencies explicitly requested by export plugins:
 
 The exact Gradle-resolved tree, final merged manifest, and all transitive SDK versions have not yet been verified from a new AAB. In particular resolve AppMetrica and any LevelPlay AdQuality/reporting components before final disclosures. Do not treat the listed adapter POM version as the only SDK version.
 
+## Previously released package evidence
+
+Local verification of the latest saved production artifact `CozyCafe-1.0.3.9-LIVE.aab` found the Google Mobile Ads App ID metadata (`com.google.android.gms.ads.APPLICATION_ID`) in the merged Android manifest and Google Mobile Ads classes in `base/dex/classes.dex`. The signed AAB is dated 2026-12-08. Current source on `test` has removed the AdMob add-on, but the new AAB must be independently checked before saying it is absent. Until older versions are no longer served/installed under the applicable policy, legal/Data Safety review should account for this previously released package and its actual runtime behavior.
+
 ## Data flows visible in application source
 
 - **IP geolocation:** HTTPS GET `https://www.cloudflare.com/cdn-cgi/trace`; the app parses `loc` (country code). Cloudflare receives the request source IP and normal HTTP connection metadata. No GPS or SIM permission is used for this lookup. Country detection is approximate and does not identify US states.
