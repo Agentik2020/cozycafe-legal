@@ -29,11 +29,11 @@ Other Android dependencies explicitly requested by export plugins:
 - Local `cozy_notify.aar` for on-device reminders and local LevelPlay segment bridge AAR.
 - Godot 4.7.2 custom encrypted Android engine.
 
-The exact Gradle-resolved tree, final merged manifest, and all transitive SDK versions have not yet been verified from a new AAB. In particular resolve AppMetrica and any LevelPlay AdQuality/reporting components before final disclosures. Do not treat the listed adapter POM version as the only SDK version.
+The export-context Gradle-resolved tree and all transitive SDK versions have not yet been verified. An offline Gradle dependency report run against the checked-in export project omitted dynamically injected Godot mediation dependencies and is not authoritative. Resolve AppMetrica and any LevelPlay AdQuality/reporting components before final disclosures. Do not treat the listed adapter POM version as the only SDK version.
 
 ## Previously released package evidence
 
-Local verification of the latest saved production artifact `CozyCafe-1.0.3.9-LIVE.aab` found the Google Mobile Ads App ID metadata (`com.google.android.gms.ads.APPLICATION_ID`) in the merged Android manifest and Google Mobile Ads classes in `base/dex/classes.dex`. The signed AAB is dated 2026-12-08. Current source on `test` has removed the AdMob add-on, but the new AAB must be independently checked before saying it is absent. Until older versions are no longer served/installed under the applicable policy, legal/Data Safety review should account for this previously released package and its actual runtime behavior.
+Local verification of the latest saved production artifact `CozyCafe-1.0.3.9-LIVE.aab` found the Google Mobile Ads App ID metadata (`com.google.android.gms.ads.APPLICATION_ID`) in the merged Android manifest and Google Mobile Ads classes in `base/dex/classes.dex`. The signed AAB is dated 2026-12-08. The 1.0.4.1 live candidate has no Google Mobile Ads App ID metadata. DEX inspection found references to `AdView`, `MobileAds`, and `AdRequest`, but no definitions of those classes. This does not establish that the Google Mobile Ads SDK is packaged as active code; confirm via the export-context resolved dependency tree and final merged manifest. Until older versions are no longer served/installed under the applicable policy, legal/Data Safety review should account for 1.0.3.9 and its actual runtime behavior.
 
 ## Data flows visible in application source
 
