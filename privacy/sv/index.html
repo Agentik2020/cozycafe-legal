@@ -14,7 +14,7 @@
 <main>
 <a class="studio-home" href="https://agentik2020.github.io/cozy-cafe/?lang=sv">‹ Cozy Cafe</a>
 <h1>Cozy Cafe — Integritetspolicy</h1>
-<p class="date">Senast uppdaterad: 2026-12-16</p>
+<p class="date">Senast uppdaterad: 2026-12-18</p>
 <p class="note">Detta är en översättning. Om den avviker från den engelska versionen gäller den engelska versionen.</p>
 <p>Den här integritetspolicyn förklarar hur Agentik Studio (”vi”) hanterar information i samband med mobilspelet <b>Cozy Cafe</b> (”spelet”): vilken information det gäller, varför och vilka val du har.</p>
 <p>Spelet har inga användarkonton; framsteg sparas på din enhet. Google Play hanterar köp. Den publicerade AdMob-versionen använder Google för annonser; versioner med Unity LevelPlay kan använda leverantörerna i avsnitt 6 endast om de är integrerade och aktiverade.</p>
@@ -36,7 +36,9 @@
 <h3>1.3 Information du skickar till oss</h3>
 <p>Om du mejlar supporten får vi din e-postadress och det du skriver i meddelandet. Knappen ”Kontakta oss” i spelet förifyller mejlet med spelversion, enhetsmodell, systemversion, språk och din nuvarande nivå så att vi kan hjälpa dig snabbare; du kan ta bort dem innan du skickar.</p>
 <h3>1.4 Information vi inte samlar in</h3>
-<p>Vi frågar inte efter ditt namn, telefonnummer, postadress, foton, kontakter, exakta plats eller inloggningsuppgifter, och spelet har ingen inloggning, ingen chatt, inga sociala funktioner och inget användarskapat innehåll.</p></section>
+<p>Vi frågar inte efter ditt namn, telefonnummer, postadress, foton, kontakter, exakta plats eller inloggningsuppgifter, och spelet har ingen inloggning, ingen chatt, inga sociala funktioner och inget användarskapat innehåll.</p>
+<h3>1.5 Regionala integritetsinställningar och annonskontroller</h3><p>I versioner med regionala integritetskontroller skickar Spelet en HTTPS-begäran till Cloudflare (www.cloudflare.com/cdn-cgi/trace) för att uppskatta ditt land utifrån anslutningens IP-adress. Cloudflare tar emot IP-adressen och vanliga anslutningsmetadata. Spelet använder landskoden för att välja tillämpliga krav och sparar inte den IP-adress som tjänsten returnerar. Spelet begär ingen GPS-plats och använder inte SIM-kort eller enhetens språk för den här kontrollen. IP-baserad platsbestämning är ungefärlig; om regionen inte kan fastställas tillämpas mer försiktiga inställningar.</p>
+<p>Versioner med fjärrstyrning av annonser hämtar även en annonskonfigurationsfil från GitHub Pages; värdtjänsten tar emot vanliga anslutningsmetadata, inklusive IP-adress. Dessa begäranden kan ske innan du gör dina val om annonssamtycke, eftersom de används för att fastställa tillämpliga inställningar och hantera annonser säkert. Leverantörernas lagring av nätverksdata styrs av deras policyer och tillämplig lag.</p></section>
 <section id="use"><h2>2. Hur vi använder information</h2>
 <ul>
 <li><b>Driva spelet</b>: spara dina framsteg och inställningar på din enhet.</li>
@@ -54,12 +56,14 @@
 <li>På Android kan du återställa eller ta bort ditt reklam-ID och stänga av anpassade annonser i enhetens inställningar (oftast Inställningar → Google → Annonser, eller Inställningar → Integritet → Annonser).</li>
 <li>Köpet ”Ingen reklam” tar bort menybannern och annonserna mellan nivåer. Belöningsvideor finns kvar och är alltid frivilliga.</li>
 </ul>
-<p>Läs mer: <a href="https://policies.google.com/technologies/partner-sites">Hur Google använder data från webbplatser eller appar som använder Googles tjänster</a>, <a href="https://support.google.com/admob/answer/6128543">AdMob och användardata</a>, <a href="https://adssettings.google.com">Googles annonsinställningar</a>.</p></section>
+<p>Läs mer: <a href="https://policies.google.com/technologies/partner-sites">Hur Google använder data från webbplatser eller appar som använder Googles tjänster</a>, <a href="https://support.google.com/admob/answer/6128543">AdMob och användardata</a>, <a href="https://adssettings.google.com">Googles annonsinställningar</a>.</p>
+<p>LevelPlay-versioner erbjuder, där det är tillämpligt, separata val om annons-SDK:ernas nödvändiga åtkomst till enhetsdata och om personalisering. Att avstå från personalisering är inte detsamma som att avstå från nödvändig åtkomst till enhetsdata: vanliga annonser kan finnas kvar där det är tillåtet. Om det nödvändiga SDK-samtycket avslås får inga nya annonsförfrågningar göras. Där det finns kan du med Ad Choices ändra ett tidigare val; du kan också kontakta oss eller berörd leverantör om återkallelse eller radering. Icke-personaliserade annonser kan fortfarande använda tekniska data för leverans, mätning och bedrägeriförebyggande.</p></section>
 <section id="purchases"><h2>4. Köp i spelet (Google Play)</h2>
 <p>Alla köp i spelet (juvelpaket, ”Ingen reklam”, ”Obegränsade hjärtan”) görs via <b>Google Play</b>. Google behandlar din betalning och dina betalningsuppgifter enligt <a href="https://policies.google.com/privacy">Googles integritetspolicy</a> och <a href="https://play.google.com/about/play-terms/">Google Plays användarvillkor</a>. Vi får bara den information som behövs för att leverera och kontrollera köpet (produkt, ordernummer, köpstatus).</p></section>
 <section id="share"><h2>5. Hur information delas</h2>
 <p>Vi säljer inte dina personuppgifter mot pengar och delar dem inte med någon, utom:</p>
 <ul>
+<li>I versioner med regional och fjärrstyrd annonskontroll tar Cloudflare och GitHub Pages emot anslutningsdata för att fastställa landet och hämta konfigurationen. GitHub loggar också IP-adresser för besökare på Pages av säkerhetsskäl. Se avsnitt 1.5 och 6.</li>
 <li>Leverantörer i avsnitt 6 och deras efterfråge- och mätpartners får annonsuppgifter för dessa ändamål; Google Play får köpuppgifter. Leverantörerna kan vara självständiga personuppgiftsansvariga.</li>
 <li><b>Rättsliga skäl</b>: när lag, domstolsbeslut eller en giltig begäran från en myndighet kräver det, eller för att skydda användares, allmänhetens eller vår egen rätt, egendom eller säkerhet;</li>
 <li><b>Företagsöverlåtelse</b>: om spelet övergår till en annan ägare måste den ägaren följa denna policy;</li>
@@ -81,7 +85,8 @@
 <li><a href="https://www.digitalturbine.com/legal/notice-at-collection-and-privacy-policy-general-dt-test-apps">DT Exchange (Digital Turbine / Fyber)</a></li>
 <li><a href="https://www.digitalturbine.com/legal">Digital Turbine – privacy and legal information</a></li>
 <li><a href="https://www.moloco.com/terms-and-policies/advertising-privacy-notice">Moloco</a></li>
-<li><a href="https://www.pangleglobal.com/privacy/enduser">Pangle</a></li></ul></section>
+<li><a href="https://www.pangleglobal.com/privacy/enduser">Pangle</a></li></ul>
+<p><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages / GitHub</a> · <a href="https://appmetrica.yandex.com/docs/en/data-security/google-data-safety">AppMetrica</a> — Cloudflare och GitHub Pages gäller versioner med motsvarande funktioner; AppMetrica avser Yandex-annonsintegrationer där den komponenten används.</p></section>
 <section id="retention"><h2>7. Lagringstid</h2>
 <ul>
 <li>Framstegen finns kvar på din enhet tills du avinstallerar spelet eller rensar dess data.</li>
@@ -103,10 +108,10 @@
 <p>Följande kategorier kan samlas in och lämnas ut beroende på version och integritetsval. Tidigare AdMob-version använde Google för annonser; andra leverantörer gäller endast när de är aktiva.</p>
 <table>
 <tr><th>Kategori</th><th>Exempel</th><th>Lämnas ut till</th></tr>
-<tr><td>Identifierare</td><td>Reklam-ID, IP-adress; din e-post om du skriver till oss</td><td>Google; Unity / Liftoff / Meta / Chartboost / Yandex / InMobi / Mintegral / DT Exchange / Moloco / Pangle; Agentik Studio</td></tr>
+<tr><td>Identifierare</td><td>Reklam-ID, IP-adress; din e-post om du skriver till oss</td><td>Google; Unity / Liftoff / Meta / Chartboost / Yandex / InMobi / Mintegral / DT Exchange / Moloco / Pangle; Agentik Studio; Cloudflare / GitHub</td></tr>
 <tr><td>Kommersiell information</td><td>Uppgifter om köp i spelet</td><td>Google Play</td></tr>
 <tr><td>Internet- eller nätverksaktivitet</td><td>Interaktion med annonser</td><td>Google; Unity / Liftoff / Meta / Chartboost / Yandex / InMobi / Mintegral / DT Exchange / Moloco / Pangle</td></tr>
-<tr><td>Ungefärlig plats</td><td>Land eller region utifrån IP-adressen</td><td>Google; Unity / Liftoff / Meta / Chartboost / Yandex / InMobi / Mintegral / DT Exchange / Moloco / Pangle</td></tr>
+<tr><td>Ungefärlig plats</td><td>Land eller region utifrån IP-adressen</td><td>Google; Unity / Liftoff / Meta / Chartboost / Yandex / InMobi / Mintegral / DT Exchange / Moloco / Pangle; Cloudflare / GitHub</td></tr>
 </table>
 <p>Nödvändigt samtycke måste inhämtas före behandlingen. Ändra eller återkalla samtycke eller avstå från riktad reklam eller försäljning/delning via tillgängliga integritetsinställningar i Spelet, leverantörernas verktyg nedan eller kontakta oss. Annonser som inte uppfyller ålders- eller samtyckeskrav ska vara avstängda.</p></section>
 <section id="changes"><h2>13. Ändringar i denna policy</h2>
